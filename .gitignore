@@ -1,0 +1,6 @@
+# Ignore VS Code workspace settings
+.vscode/
+
+# Ignore build outputs
+bin/
+obj/
